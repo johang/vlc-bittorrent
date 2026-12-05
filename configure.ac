@@ -26,7 +26,7 @@ AM_CONDITIONAL([WITH_TESTS], [test x$with_tests = xyes])
 AM_COND_IF([WITH_TESTS], [PKG_CHECK_MODULES(LIBVLC, libvlc >= 3.0.0)])
 
 # Compile with -std=c++14 or later
-AX_CXX_COMPILE_STDCXX_14(noext, mandatory)
+AX_CXX_COMPILE_STDCXX_17(noext, mandatory)
 
 # Check libtool
 LT_INIT
